@@ -1,0 +1,19 @@
+Glucose Dash
+Copyright 2026 pablomuelascc
+
+This product is a modified version of Pangu Dash (https://github.com/mschache/pangu-dash),
+licensed under the Apache License, Version 2.0. Pangu Dash is the work of its author(s).
+
+Changes made in Glucose Dash (2026):
+- New application id (io.github.glucosedash.karoo) and Karoo extension id (glucosedash), so it installs next to Pangu Dash.
+- Live CGM glucose from Nightscout, Abbott LibreLinkUp, Dexcom Share or xDrip+/Juggluco over the phone hotspot:
+  a Glucose field, glucose as a big number and as a panel.
+- Food field: six configurable food buttons that log carbs with one tap, optionally as Nightscout treatments,
+  with Undo, an offline outbox, and a Food history field to delete a tap logged by mistake.
+- Food taps are ignored for a moment after the ride page changes.
+- Computed VAM from barometric altitude, tap anywhere on a panel to switch it, power always in the big-number cycle.
+- Network timeouts no longer stop the glucose and food polling loops.
+- Glucose and food texts in Spanish or English by the Karoo's language.
+- A ride log (GPS track, power, heart rate, glucose, food) handed to the Glucose Dash phone app over the home WiFi.
+
+Fonts are under the SIL Open Font License; see the LICENSES folder.
