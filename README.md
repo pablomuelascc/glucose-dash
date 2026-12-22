@@ -103,6 +103,7 @@ La **app del móvil Android** (tus salidas con su glucosa, qué te sube cada ali
 
 | Versión | Fecha | Qué cambia |
 |---|---|---|
+| **1.0.5** | 22/12/2026 | Botón **«Probar la conexión»** en los ajustes de glucosa: pide una lectura en ese momento y te dice si llega o, en palabras sencillas, qué falla. **LibreLinkUp** se adapta solo cuando Abbott pide una versión más nueva de su app. |
 | **1.0.4** | 20/12/2026 | **LibreLinkUp arreglado.** Abbott empezó a rechazar las versiones antiguas de su app y salía «LibreLinkUp: cierra sesión en su app y vuelve a entrar» aunque el correo y la contraseña estuvieran bien. Ahora entra como una versión actual de LibreLinkUp. |
 | **1.0.3** | 13/12/2026 | Panel **Pulso · potencia · glucosa** rehecho: glucosa de 3 h arriba y los últimos 5 min abajo (potencia por zonas, FTP y pulso; sin potenciómetro, zonas de pulso). Aviso nuevo «Pulso +N a igual potencia». |
 | **1.0.2** | 12/12/2026 | Paneles nuevos **Comer**, **En marcha**, **Pulso · potencia · glucosa**, **Resumen** y **Compañero**. Aviso antes de un bloque fuerte y rachas en rango. La glucosa se guarda en el FIT. NP, potencia media y kcal ya no desaparecen cuando el potenciómetro se duerme en una parada. Incluye los arreglos de la 1.0.1, que no salió por separado: el aviso de muy baja repite cada 5 min, «--» tras 30 min sin lecturas, envíos que se recuperan al volver la cobertura y el código de 6 cifras que se bloquea tras 5 fallos. |
@@ -141,7 +142,7 @@ Hecha por [@pablomuelascc](https://pablomuelas.cc), ciclista con diabetes tipo 1
 Open Glucose Dash, choose your glucose source and your foods, and add the fields to a ride profile.
 The app follows the Karoo's language (Spanish or English).
 
-**Versions:** **1.0.4** (20 Dec 2026) LibreLinkUp fixed · **1.0.3** (13 Dec) HR · power · glucose panel redesigned, "HR +N at same power" warning ·
+**Versions:** **1.0.5** (22 Dec 2026) "Test connection" button in the glucose settings, LibreLinkUp adapts by itself when Abbott asks for a newer version · **1.0.4** (20 Dec) LibreLinkUp fixed · **1.0.3** (13 Dec) HR · power · glucose panel redesigned, "HR +N at same power" warning ·
 **1.0.2** (12 Dec) Eat, On board, HR · power · glucose, Summary and Companion panels, interval and streak alerts, glucose in the FIT file, and the 1.0.1 fixes · **1.0.0** (7 Dec) first release.
 Full notes in [Releases](https://github.com/pablomuelascc/glucose-dash/releases).
 
